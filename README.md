@@ -50,3 +50,8 @@ LICENSE              MIT
 ```sh
 OUTPUT_DIR=./output node main.ts   # run twice; dossier.json is identical
 ```
+
+![badge](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/liaoh265-spec/starfall-vale/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/liaoh265-spec/starfall-vale/reward.svg)
+https://make.fun/bounty/best-open-world-game-20261224-0000
